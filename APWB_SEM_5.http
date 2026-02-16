@@ -1,0 +1,6 @@
+@APWB_SEM_5_HostAddress = http://localhost:5130
+
+GET {{APWB_SEM_5_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
